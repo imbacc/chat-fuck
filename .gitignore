@@ -1,5 +1,5 @@
 node_modules/
-dist/
+
 build/
 .pnpm-store/
 .cache/
@@ -9,3 +9,4 @@ build/
 .env.*
 !.env.example
 tmp/
+key.*
